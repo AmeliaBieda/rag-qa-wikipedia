@@ -63,12 +63,13 @@ rag-qa-wikipedia/
 - **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**).
 - **Reproducibility:** Raw text, intermediate datasets, embeddings, and FAISS indices are excluded from Git. Exact article revisions are recorded in `configs/corpus_manifest.json`.
 
-### Option 1: Download Precomputed Snapshot from GitHub Release `data-v1` (Recommended)
+### Option 1: Use Precomputed GitHub Releases (Recommended)
 
-Use the frozen snapshot to skip Wikipedia scraping (~4 min) and Flan-T5 QA generation (~90 min on CPU), ensuring every team member evaluates on the exact same corpus revisions, chunks, and splits.
+Download the frozen releases to ensure every run uses the exact same corpus revisions, chunks, and splits while skipping slow CPU steps (Wikipedia scraping, Flan-T5 QA generation, and chunk embedding).
 
-1. Open the [`data-v1` GitHub Release](https://github.com/AmeliaBieda/rag-qa-wikipedia/releases/tag/data-v1) and download **`data_snapshot_v1.zip`** under **Assets**.
-2. Extract `data_snapshot_v1.zip` and place each file into its corresponding directory inside the repository root:
+#### 1. Corpus & QA Snapshot — Release [`data-v1`](https://github.com/AmeliaBieda/rag-qa-wikipedia/releases/tag/data-v1)
+1. Download **`data_snapshot_v1.zip`** from **Assets**.
+2. Extract the archive and place each file into its target path inside the repository root:
 
 | Extracted File | Target Path | Description |
 |---|---|---|
@@ -77,17 +78,30 @@ Use the frozen snapshot to skip Wikipedia scraping (~4 min) and Flan-T5 QA gener
 | `chunks.parquet` | `data/processed/chunks.parquet` | 4,581 base chunks (200 words, 15% overlap) |
 | `questions_split.csv` | `data/processed/questions_split.csv` | Article-grouped `dev`/`test` split (123 dev / 117 test; also tracked in Git) |
 
-Once the files are in place, you can skip Step 1 (`01_prepare_data.py`) and run retrieval directly.
+With `data-v1` in place, skip Step 1 (`01_prepare_data.py`) and start from `02_run_retrieval.py`.
 
-### Option 2: Rebuild from Scratch
+#### 2. Precomputed Embeddings & FAISS Index — Release [`artifacts-v1`](https://github.com/AmeliaBieda/rag-qa-wikipedia/releases/tag/artifacts-v1) *(Optional)*
+1. Download **`artifacts_v1.zip`** from **Assets**.
+2. Extract it **directly into the repository root** (`rag-qa-wikipedia/`) — folder paths are already preserved inside the archive:
+   - `models/faiss_*.faiss` — pre-built FAISS index of the best dense retriever (for instant querying and live demo)
+   - `data/processed/emb_*.npy` — cached chunk embeddings for all dense models and chunk-size ablations
+   - `data/processed/retrieval_ranked.npz` & `data/processed/retrieval_meta.json` — saved rankings and metadata reused by Step 3
 
-If you do not download `data_snapshot_v1.zip`, run:
+With both `data-v1` and `artifacts-v1` extracted, you can skip Steps 1–2 and run `03_run_reader_and_xai.py` directly.
+
+---
+
+### Option 2: Rebuild Everything from Scratch
+
+If you prefer not to download any releases, run the pipeline sequentially from the repository root:
 
 ```bash
 python -m scripts.01_prepare_data
+python -m scripts.02_run_retrieval
+python -m scripts.03_run_reader_and_xai
 ```
 
-This fetches 300 articles via the MediaWiki API, writes `data/raw/wikipedia_ml.jsonl` and `configs/corpus_manifest.json`, builds base chunks, generates QA pairs with Flan-T5, and creates the article-grouped `dev`/`test` split.
+This fetches 300 Wikipedia articles via the MediaWiki API, builds chunks, generates QA pairs and splits, computes all dense embeddings and FAISS indices, and runs the reader/XAI evaluation (a GPU is strongly recommended for Steps 1–3).
 
 ---
 
