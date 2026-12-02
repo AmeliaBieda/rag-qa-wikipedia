@@ -1,0 +1,7 @@
+condition,gold_section_retrieved,n,contains,f1,abstain
+bm25,False,3,0.0,0.0,0.667
+bm25,True,57,0.351,0.327,0.211
+dense-bge-base,False,16,0.062,0.105,0.375
+dense-bge-base,True,44,0.455,0.389,0.25
+hybrid+rerank,False,3,0.0,0.0,0.667
+hybrid+rerank,True,57,0.439,0.368,0.316

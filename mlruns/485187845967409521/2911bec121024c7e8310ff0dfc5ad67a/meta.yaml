@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/2911bec121024c7e8310ff0dfc5ad67a/artifacts
+end_time: 1796219322780
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: 2911bec121024c7e8310ff0dfc5ad67a
+run_name: tfidf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796219322768
+status: 3
+tags: []
+user_id: root

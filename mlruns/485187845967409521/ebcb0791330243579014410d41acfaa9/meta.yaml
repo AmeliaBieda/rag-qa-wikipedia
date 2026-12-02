@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/ebcb0791330243579014410d41acfaa9/artifacts
+end_time: 1796219342386
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: ebcb0791330243579014410d41acfaa9
+run_name: dense-minilm
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796219342374
+status: 3
+tags: []
+user_id: root

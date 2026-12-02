@@ -1,0 +1,9 @@
+question,gold,top1,bm25_hit5
+What is a core component of some of these attacks?,7:Related attacks,Adversarial machine learning::Specific attack types,True
+What are features connected by weights called?,2:Foundational concepts,Feature Importance::Introduction,True
+What is the difference between a vector and a vector?,2:Similarity,Feature (machine learning)::Feature vectors,False
+What is the weighted average of these two terms?,2:Information-theoretic definition of category utility,K-nearest neighbors algorithm::The weighted nearest neighbor classifier,True
+What are the two data matrices XRnp and YRnq?,2:Canonical-correlation analysis based methods,Attention (machine learning)::Historical variants,True
+What is a subset of L(xxy)?,1:Definition,Structured sparsity regularization::Intersection of complements: group Lasso,True
+"What are the classical definitions of precision, recall, and F-score?",10:Generalisation to continuous distributions,Precision and recall::Definitions,True
+What are some examples of non-negativity constraints on feature vectors?,1:Clustering,Geometric feature learning::Evaluation framework,True

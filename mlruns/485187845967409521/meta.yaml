@@ -1,0 +1,9 @@
+artifact_location: file:///content/rag-qa-wikipedia/mlruns/485187845967409521
+creation_time: 1796219320977
+effective_trace_archival_retention: null
+experiment_id: '485187845967409521'
+last_update_time: 1796219320977
+lifecycle_stage: active
+name: rag-wikipedia-ml
+trace_location: null
+workspace: default

@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/2a1cb1a4a34944278ee53755f4d11d72/artifacts
+end_time: 1796219325014
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: 2a1cb1a4a34944278ee53755f4d11d72
+run_name: bm25
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796219325001
+status: 3
+tags: []
+user_id: root

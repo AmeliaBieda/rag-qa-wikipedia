@@ -1,0 +1,5 @@
+condition,contains,f1,tok_recall,false_abstain,abstain_on_unanswerable,grounded,ctx_has_answer
+no_retrieval,0.0,0.054,0.093,0.35,0.0,,
+bm25,0.333,0.31,0.412,0.233,1.0,0.934,0.817
+dense-bge-base,0.35,0.314,0.428,0.283,0.917,0.862,0.733
+hybrid+rerank,0.417,0.349,0.476,0.333,1.0,0.938,0.85

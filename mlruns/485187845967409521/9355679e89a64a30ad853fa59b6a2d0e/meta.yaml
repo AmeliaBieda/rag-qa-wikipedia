@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/9355679e89a64a30ad853fa59b6a2d0e/artifacts
+end_time: 1796219422915
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: 9355679e89a64a30ad853fa59b6a2d0e
+run_name: hybrid-bm25+dense-bge-base
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796219422903
+status: 3
+tags: []
+user_id: root

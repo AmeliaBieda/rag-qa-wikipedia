@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/411b57ed1bd149d1a218978be65ddbb2/artifacts
+end_time: 1796219419188
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: 411b57ed1bd149d1a218978be65ddbb2
+run_name: dense-bge-base
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796219419175
+status: 3
+tags: []
+user_id: root
