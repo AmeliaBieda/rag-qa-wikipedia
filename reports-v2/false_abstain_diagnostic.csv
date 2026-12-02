@@ -1,0 +1,5 @@
+condition,n,abstained,abstained_with_answer_in_ctx,share_of_answerable_in_ctx_that_abstained
+no_retrieval,60,13,0,0.0
+bm25,60,10,7,0.125
+dense-bge-base,60,16,12,0.24
+hybrid+rerank,60,14,13,0.228

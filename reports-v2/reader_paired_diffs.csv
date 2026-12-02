@@ -1,0 +1,9 @@
+metric,A,B,n,diff_A_minus_B,ci_lo,ci_hi,p_diff<=0
+contains,hybrid+rerank,bm25,60,0.067,-0.033,0.167,0.131
+contains,hybrid+rerank,dense-bge-base,60,0.083,-0.017,0.2,0.077
+contains,dense-bge-base,bm25,60,-0.017,-0.133,0.083,0.686
+contains,hybrid+rerank,no_retrieval,60,0.517,0.383,0.633,0.0
+f1,hybrid+rerank,bm25,60,0.021,-0.051,0.09,0.273
+f1,hybrid+rerank,dense-bge-base,60,0.018,-0.067,0.105,0.328
+f1,dense-bge-base,bm25,60,0.003,-0.084,0.09,0.487
+f1,hybrid+rerank,no_retrieval,60,0.332,0.23,0.439,0.0

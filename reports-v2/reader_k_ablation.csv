@@ -1,0 +1,3 @@
+condition,contains,f1,tok_recall,false_abstain,abstain_on_unanswerable,grounded,ctx_has_answer
+hybrid+rerank@k3,0.483,0.397,0.514,0.267,1.0,0.945,0.95
+hybrid+rerank@k8,0.5,0.425,0.549,0.233,0.917,0.945,0.95

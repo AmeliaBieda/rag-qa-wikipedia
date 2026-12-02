@@ -1,5 +1,5 @@
 ,bm25,dense-bge-base,hybrid+rerank
-correct,21,23,26
-false abstain,14,17,20
-reader error (gold retrieved),24,12,13
-retrieval miss -> wrong,1,8,1
+correct,29,27,33
+false abstain,10,16,14
+reader error (gold retrieved),21,10,12
+retrieval miss -> wrong,0,7,1
