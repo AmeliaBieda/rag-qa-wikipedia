@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/16ddf6d47d2b4465b47662880bc578c7/artifacts
+end_time: 1796228067347
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: 16ddf6d47d2b4465b47662880bc578c7
+run_name: dense-bge-small-chunk400
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228067334
+status: 3
+tags: []
+user_id: root

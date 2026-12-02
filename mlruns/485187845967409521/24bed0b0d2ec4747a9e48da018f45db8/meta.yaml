@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/24bed0b0d2ec4747a9e48da018f45db8/artifacts
+end_time: 1796228005802
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: 24bed0b0d2ec4747a9e48da018f45db8
+run_name: hybrid+rerank-top10
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228005790
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,14 @@
+artifact_uri: file:///content/rag-qa-wikipedia/mlruns/485187845967409521/cc196f5221b5400286f65e486f19c0c4/artifacts
+end_time: 1796228033498
+entry_point_name: ''
+experiment_id: '485187845967409521'
+lifecycle_stage: active
+run_id: cc196f5221b5400286f65e486f19c0c4
+run_name: bm25-chunk100
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228033485
+status: 3
+tags: []
+user_id: root

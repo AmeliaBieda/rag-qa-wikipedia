@@ -87,9 +87,18 @@ def main() -> None:
     ap.add_argument("--n-answerable", type=int, default=None, help="override cfg['reader']['n_reader_questions']")
     ap.add_argument("--k-ablation", type=int, nargs="*", default=[3, 8], help="extra k_reader values for hybrid+rerank")
     ap.add_argument("--skip-xai", action="store_true")
+    ap.add_argument(
+        "--reports-dir",
+        type=Path,
+        default=Path("reports-v2"),
+        help="output directory for reports and figures (default: reports-v2)",
+    )
     args = ap.parse_args()
 
     ensure_dirs()
+    reports_dir = args.reports_dir
+    reports_dir.mkdir(parents=True, exist_ok=True)
+    (reports_dir / "figures").mkdir(parents=True, exist_ok=True)
     cfg = load_config()
     seed = cfg["seed"]
     set_seed(seed)
