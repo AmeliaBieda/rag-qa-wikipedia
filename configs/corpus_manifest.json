@@ -1,0 +1,2102 @@
+[
+ {
+  "title": "Machine learning",
+  "pageid": 233488,
+  "revid": 1388974347,
+  "timestamp": "2026-12-01T04:33:01Z",
+  "n_chars": 60028
+ },
+ {
+  "title": "Supervised learning",
+  "pageid": 20926,
+  "revid": 1384517798,
+  "timestamp": "2026-11-08T17:04:54Z",
+  "n_chars": 17353
+ },
+ {
+  "title": "Unsupervised learning",
+  "pageid": 233497,
+  "revid": 1364965375,
+  "timestamp": "2026-07-19T15:00:20Z",
+  "n_chars": 14185
+ },
+ {
+  "title": "Weak supervision",
+  "pageid": 60968880,
+  "revid": 1386056811,
+  "timestamp": "2026-11-16T17:45:29Z",
+  "n_chars": 13536
+ },
+ {
+  "title": "Reinforcement learning",
+  "pageid": 66294,
+  "revid": 1388722593,
+  "timestamp": "2026-11-29T19:12:48Z",
+  "n_chars": 36343
+ },
+ {
+  "title": "Deep learning",
+  "pageid": 32472154,
+  "revid": 1388989575,
+  "timestamp": "2026-12-01T06:29:09Z",
+  "n_chars": 56147
+ },
+ {
+  "title": "Neural network (machine learning)",
+  "pageid": 21523,
+  "revid": 1388980599,
+  "timestamp": "2026-12-01T05:17:16Z",
+  "n_chars": 45394
+ },
+ {
+  "title": "Backpropagation",
+  "pageid": 1360091,
+  "revid": 1386722640,
+  "timestamp": "2026-11-20T04:53:58Z",
+  "n_chars": 26700
+ },
+ {
+  "title": "Convolutional neural network",
+  "pageid": 40409788,
+  "revid": 1385764536,
+  "timestamp": "2026-11-15T03:04:20Z",
+  "n_chars": 59766
+ },
+ {
+  "title": "Recurrent neural network",
+  "pageid": 1706303,
+  "revid": 1383645247,
+  "timestamp": "2026-11-03T22:34:57Z",
+  "n_chars": 34014
+ },
+ {
+  "title": "Long short-term memory",
+  "pageid": 10711453,
+  "revid": 1388451588,
+  "timestamp": "2026-11-28T06:53:58Z",
+  "n_chars": 14923
+ },
+ {
+  "title": "Gated recurrent unit",
+  "pageid": 50569499,
+  "revid": 1368041305,
+  "timestamp": "2026-08-06T17:48:43Z",
+  "n_chars": 2842
+ },
+ {
+  "title": "Transformer (deep learning)",
+  "pageid": 61603971,
+  "revid": 1388844103,
+  "timestamp": "2026-11-30T12:03:38Z",
+  "n_chars": 47471
+ },
+ {
+  "title": "Attention (machine learning)",
+  "pageid": 66001552,
+  "revid": 1387528036,
+  "timestamp": "2026-11-24T10:45:14Z",
+  "n_chars": 17285
+ },
+ {
+  "title": "Autoencoder",
+  "pageid": 6836612,
+  "revid": 1375973936,
+  "timestamp": "2026-09-21T05:41:12Z",
+  "n_chars": 23560
+ },
+ {
+  "title": "Generative adversarial network",
+  "pageid": 50073184,
+  "revid": 1388821650,
+  "timestamp": "2026-11-30T07:32:57Z",
+  "n_chars": 41265
+ },
+ {
+  "title": "Variational autoencoder",
+  "pageid": 62078649,
+  "revid": 1385104882,
+  "timestamp": "2026-11-11T22:17:33Z",
+  "n_chars": 12205
+ },
+ {
+  "title": "Diffusion model",
+  "pageid": 71912239,
+  "revid": 1386894071,
+  "timestamp": "2026-11-21T07:01:15Z",
+  "n_chars": 42753
+ },
+ {
+  "title": "Support vector machine",
+  "pageid": 65309,
+  "revid": 1377218945,
+  "timestamp": "2026-09-28T10:17:26Z",
+  "n_chars": 32161
+ },
+ {
+  "title": "Random forest",
+  "pageid": 1363880,
+  "revid": 1373673788,
+  "timestamp": "2026-09-07T06:29:12Z",
+  "n_chars": 22760
+ },
+ {
+  "title": "Decision tree learning",
+  "pageid": 577003,
+  "revid": 1388854634,
+  "timestamp": "2026-11-30T14:03:02Z",
+  "n_chars": 25441
+ },
+ {
+  "title": "Gradient boosting",
+  "pageid": 26649339,
+  "revid": 1373672597,
+  "timestamp": "2026-09-07T06:14:31Z",
+  "n_chars": 14622
+ },
+ {
+  "title": "AdaBoost",
+  "pageid": 1645603,
+  "revid": 1380247235,
+  "timestamp": "2026-10-14T17:25:04Z",
+  "n_chars": 14401
+ },
+ {
+  "title": "Naive Bayes classifier",
+  "pageid": 87339,
+  "revid": 1388864581,
+  "timestamp": "2026-11-30T15:38:07Z",
+  "n_chars": 28059
+ },
+ {
+  "title": "K-nearest neighbors algorithm",
+  "pageid": 1775388,
+  "revid": 1384521639,
+  "timestamp": "2026-11-08T17:30:56Z",
+  "n_chars": 19475
+ },
+ {
+  "title": "K-means clustering",
+  "pageid": 1860407,
+  "revid": 1380990513,
+  "timestamp": "2026-10-19T08:20:17Z",
+  "n_chars": 40669
+ },
+ {
+  "title": "Hierarchical clustering",
+  "pageid": 477573,
+  "revid": 1385978288,
+  "timestamp": "2026-11-16T06:04:17Z",
+  "n_chars": 25431
+ },
+ {
+  "title": "DBSCAN",
+  "pageid": 13747309,
+  "revid": 1388331602,
+  "timestamp": "2026-11-27T17:27:02Z",
+  "n_chars": 18076
+ },
+ {
+  "title": "Principal component analysis",
+  "pageid": 76340,
+  "revid": 1388542726,
+  "timestamp": "2026-11-28T18:15:08Z",
+  "n_chars": 65240
+ },
+ {
+  "title": "T-distributed stochastic neighbor embedding",
+  "pageid": 39758474,
+  "revid": 1384520040,
+  "timestamp": "2026-11-08T17:21:37Z",
+  "n_chars": 6472
+ },
+ {
+  "title": "Linear regression",
+  "pageid": 48758386,
+  "revid": 1389194225,
+  "timestamp": "2026-12-02T07:57:36Z",
+  "n_chars": 32596
+ },
+ {
+  "title": "Logistic regression",
+  "pageid": 226631,
+  "revid": 1368293703,
+  "timestamp": "2026-08-08T05:56:38Z",
+  "n_chars": 74764
+ },
+ {
+  "title": "Regularization (mathematics)",
+  "pageid": 2009061,
+  "revid": 1387110524,
+  "timestamp": "2026-11-22T16:17:58Z",
+  "n_chars": 17505
+ },
+ {
+  "title": "Overfitting",
+  "pageid": 173332,
+  "revid": 1374396766,
+  "timestamp": "2026-09-11T20:32:43Z",
+  "n_chars": 15956
+ },
+ {
+  "title": "Cross-validation (statistics)",
+  "pageid": 416612,
+  "revid": 1378616325,
+  "timestamp": "2026-10-05T06:49:13Z",
+  "n_chars": 27905
+ },
+ {
+  "title": "Bias\u2013variance tradeoff",
+  "pageid": 40678189,
+  "revid": 1360011387,
+  "timestamp": "2026-06-18T17:53:06Z",
+  "n_chars": 14523
+ },
+ {
+  "title": "Gradient descent",
+  "pageid": 201489,
+  "revid": 1388836834,
+  "timestamp": "2026-11-30T10:33:34Z",
+  "n_chars": 20037
+ },
+ {
+  "title": "Stochastic gradient descent",
+  "pageid": 1180641,
+  "revid": 1383580804,
+  "timestamp": "2026-11-03T13:44:08Z",
+  "n_chars": 26734
+ },
+ {
+  "title": "Hyperparameter optimization",
+  "pageid": 54361643,
+  "revid": 1388388672,
+  "timestamp": "2026-11-28T00:08:31Z",
+  "n_chars": 10501
+ },
+ {
+  "title": "Feature engineering",
+  "pageid": 46207323,
+  "revid": 1381695647,
+  "timestamp": "2026-10-24T05:18:31Z",
+  "n_chars": 8425
+ },
+ {
+  "title": "Feature selection",
+  "pageid": 1179950,
+  "revid": 1383096480,
+  "timestamp": "2026-10-31T23:46:49Z",
+  "n_chars": 22143
+ },
+ {
+  "title": "Dimensionality reduction",
+  "pageid": 579867,
+  "revid": 1388247888,
+  "timestamp": "2026-11-27T07:15:13Z",
+  "n_chars": 9658
+ },
+ {
+  "title": "Activation function",
+  "pageid": 14179835,
+  "revid": 1375551500,
+  "timestamp": "2026-09-18T14:03:31Z",
+  "n_chars": 6710
+ },
+ {
+  "title": "Rectified linear unit",
+  "pageid": 37862937,
+  "revid": 1387588766,
+  "timestamp": "2026-11-24T18:17:03Z",
+  "n_chars": 10667
+ },
+ {
+  "title": "Batch normalization",
+  "pageid": 57222123,
+  "revid": 1382561856,
+  "timestamp": "2026-10-29T07:17:50Z",
+  "n_chars": 20216
+ },
+ {
+  "title": "Word embedding",
+  "pageid": 43561218,
+  "revid": 1386022463,
+  "timestamp": "2026-11-16T12:32:12Z",
+  "n_chars": 10185
+ },
+ {
+  "title": "Word2Vec",
+  "pageid": 47527969,
+  "revid": 1388810363,
+  "timestamp": "2026-11-30T05:43:06Z",
+  "n_chars": 19917
+ },
+ {
+  "title": "Large language model",
+  "pageid": 73248112,
+  "revid": 1388790660,
+  "timestamp": "2026-11-30T03:09:16Z",
+  "n_chars": 56641
+ },
+ {
+  "title": "Generative pre-trained transformer",
+  "pageid": 72970020,
+  "revid": 1388896214,
+  "timestamp": "2026-11-30T19:36:44Z",
+  "n_chars": 12585
+ },
+ {
+  "title": "BERT (language model)",
+  "pageid": 62026514,
+  "revid": 1388591619,
+  "timestamp": "2026-11-28T23:17:54Z",
+  "n_chars": 16783
+ },
+ {
+  "title": "Transfer learning",
+  "pageid": 3920550,
+  "revid": 1385829666,
+  "timestamp": "2026-11-15T11:34:33Z",
+  "n_chars": 4114
+ },
+ {
+  "title": "Federated learning",
+  "pageid": 60992857,
+  "revid": 1388272095,
+  "timestamp": "2026-11-27T10:39:36Z",
+  "n_chars": 30979
+ },
+ {
+  "title": "Active learning (machine learning)",
+  "pageid": 28801798,
+  "revid": 1385710025,
+  "timestamp": "2026-11-14T21:37:16Z",
+  "n_chars": 10704
+ },
+ {
+  "title": "Anomaly detection",
+  "pageid": 8190902,
+  "revid": 1385477978,
+  "timestamp": "2026-11-13T13:32:19Z",
+  "n_chars": 17986
+ },
+ {
+  "title": "Association rule learning",
+  "pageid": 577053,
+  "revid": 1387048082,
+  "timestamp": "2026-11-22T04:50:45Z",
+  "n_chars": 29295
+ },
+ {
+  "title": "Bayesian network",
+  "pageid": 203996,
+  "revid": 1388190910,
+  "timestamp": "2026-11-27T00:12:53Z",
+  "n_chars": 25988
+ },
+ {
+  "title": "Hidden Markov model",
+  "pageid": 98770,
+  "revid": 1369030736,
+  "timestamp": "2026-08-12T13:03:37Z",
+  "n_chars": 27261
+ },
+ {
+  "title": "Gaussian process",
+  "pageid": 302944,
+  "revid": 1384200355,
+  "timestamp": "2026-11-07T02:58:15Z",
+  "n_chars": 23596
+ },
+ {
+  "title": "Q-learning",
+  "pageid": 1281850,
+  "revid": 1386419601,
+  "timestamp": "2026-11-18T12:23:42Z",
+  "n_chars": 15476
+ },
+ {
+  "title": "Markov decision process",
+  "pageid": 1125883,
+  "revid": 1381688772,
+  "timestamp": "2026-10-24T04:05:35Z",
+  "n_chars": 22624
+ },
+ {
+  "title": "Multilayer perceptron",
+  "pageid": 2266644,
+  "revid": 1385954416,
+  "timestamp": "2026-11-16T03:03:07Z",
+  "n_chars": 20565
+ },
+ {
+  "title": "Perceptron",
+  "pageid": 172777,
+  "revid": 1387461587,
+  "timestamp": "2026-11-24T01:29:38Z",
+  "n_chars": 25700
+ },
+ {
+  "title": "Self-supervised learning",
+  "pageid": 67902375,
+  "revid": 1380353226,
+  "timestamp": "2026-10-15T05:44:13Z",
+  "n_chars": 12078
+ },
+ {
+  "title": "Self-organizing map",
+  "pageid": 76996,
+  "revid": 1387556281,
+  "timestamp": "2026-11-24T14:29:38Z",
+  "n_chars": 16308
+ },
+ {
+  "title": "Boltzmann machine",
+  "pageid": 1166059,
+  "revid": 1389071558,
+  "timestamp": "2026-12-01T17:24:12Z",
+  "n_chars": 23103
+ },
+ {
+  "title": "Ensemble learning",
+  "pageid": 22212276,
+  "revid": 1388271116,
+  "timestamp": "2026-11-27T10:32:23Z",
+  "n_chars": 26744
+ },
+ {
+  "title": "Bootstrap aggregating",
+  "pageid": 1307911,
+  "revid": 1388200146,
+  "timestamp": "2026-11-27T01:10:42Z",
+  "n_chars": 13110
+ },
+ {
+  "title": "Confusion matrix",
+  "pageid": 847558,
+  "revid": 1388816397,
+  "timestamp": "2026-11-30T06:44:18Z",
+  "n_chars": 9345
+ },
+ {
+  "title": "Receiver operating characteristic",
+  "pageid": 922505,
+  "revid": 1388565496,
+  "timestamp": "2026-11-28T20:43:47Z",
+  "n_chars": 31027
+ },
+ {
+  "title": "Precision and recall",
+  "pageid": 14343887,
+  "revid": 1388539455,
+  "timestamp": "2026-11-28T17:58:45Z",
+  "n_chars": 19830
+ },
+ {
+  "title": "Curse of dimensionality",
+  "pageid": 787776,
+  "revid": 1388237103,
+  "timestamp": "2026-11-27T05:35:29Z",
+  "n_chars": 18389
+ },
+ {
+  "title": "Kernel method",
+  "pageid": 3424576,
+  "revid": 1388419968,
+  "timestamp": "2026-11-28T03:34:29Z",
+  "n_chars": 8617
+ },
+ {
+  "title": "Neural architecture search",
+  "pageid": 56643213,
+  "revid": 1372994346,
+  "timestamp": "2026-09-03T11:32:28Z",
+  "n_chars": 12479
+ },
+ {
+  "title": "Explainable artificial intelligence",
+  "pageid": 54575571,
+  "revid": 1387264827,
+  "timestamp": "2026-11-23T05:47:18Z",
+  "n_chars": 29440
+ },
+ {
+  "title": "Retrieval-augmented generation",
+  "pageid": 75229858,
+  "revid": 1388271822,
+  "timestamp": "2026-11-27T10:37:38Z",
+  "n_chars": 12483
+ },
+ {
+  "title": "Reinforcement learning from human feedback",
+  "pageid": 73200355,
+  "revid": 1388905432,
+  "timestamp": "2026-11-30T20:42:52Z",
+  "n_chars": 29634
+ },
+ {
+  "title": "Learning rate",
+  "pageid": 59969558,
+  "revid": 1386986876,
+  "timestamp": "2026-11-21T21:32:27Z",
+  "n_chars": 4983
+ },
+ {
+  "title": "Loss function",
+  "pageid": 442137,
+  "revid": 1386370650,
+  "timestamp": "2026-11-18T04:41:43Z",
+  "n_chars": 12964
+ },
+ {
+  "title": "Mixture of experts",
+  "pageid": 54238535,
+  "revid": 1384652250,
+  "timestamp": "2026-11-09T10:12:40Z",
+  "n_chars": 20607
+ },
+ {
+  "title": "Knowledge distillation",
+  "pageid": 62295363,
+  "revid": 1388153803,
+  "timestamp": "2026-11-26T20:49:08Z",
+  "n_chars": 9512
+ },
+ {
+  "title": "80 Million Tiny Images",
+  "pageid": 64439717,
+  "revid": 1309291269,
+  "timestamp": "2025-09-03T06:10:45Z",
+  "n_chars": 2688
+ },
+ {
+  "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+  "pageid": 78113392,
+  "revid": 1360606199,
+  "timestamp": "2026-06-22T15:04:49Z",
+  "n_chars": 11087
+ },
+ {
+  "title": "Accelerated Linear Algebra",
+  "pageid": 75530149,
+  "revid": 1388599996,
+  "timestamp": "2026-11-29T00:06:24Z",
+  "n_chars": 4011
+ },
+ {
+  "title": "Action model learning",
+  "pageid": 43808044,
+  "revid": 1377202734,
+  "timestamp": "2026-09-28T07:57:13Z",
+  "n_chars": 4601
+ },
+ {
+  "title": "Adversarial machine learning",
+  "pageid": 45049676,
+  "revid": 1387153295,
+  "timestamp": "2026-11-22T20:22:35Z",
+  "n_chars": 34571
+ },
+ {
+  "title": "AI data center",
+  "pageid": 81802552,
+  "revid": 1389104922,
+  "timestamp": "2026-12-01T21:17:14Z",
+  "n_chars": 15365
+ },
+ {
+  "title": "AI observability",
+  "pageid": 83585468,
+  "revid": 1385975063,
+  "timestamp": "2026-11-16T05:38:07Z",
+  "n_chars": 14507
+ },
+ {
+  "title": "AIOps",
+  "pageid": 62566206,
+  "revid": 1387251087,
+  "timestamp": "2026-11-23T04:27:13Z",
+  "n_chars": 4871
+ },
+ {
+  "title": "AIXI",
+  "pageid": 30511763,
+  "revid": 1382927357,
+  "timestamp": "2026-10-31T01:17:42Z",
+  "n_chars": 8511
+ },
+ {
+  "title": "Algorithm selection",
+  "pageid": 50773876,
+  "revid": 1382948994,
+  "timestamp": "2026-10-31T04:03:58Z",
+  "n_chars": 8570
+ },
+ {
+  "title": "Algorithmic bias",
+  "pageid": 55817338,
+  "revid": 1389103010,
+  "timestamp": "2026-12-01T21:03:39Z",
+  "n_chars": 75069
+ },
+ {
+  "title": "Algorithmic inference",
+  "pageid": 20890511,
+  "revid": 1349080432,
+  "timestamp": "2026-04-15T17:30:37Z",
+  "n_chars": 8696
+ },
+ {
+  "title": "AlphaChip",
+  "pageid": 80616342,
+  "revid": 1383577707,
+  "timestamp": "2026-11-03T13:08:00Z",
+  "n_chars": 13657
+ },
+ {
+  "title": "Aporia (company)",
+  "pageid": 73278524,
+  "revid": 1384315064,
+  "timestamp": "2026-11-07T18:05:51Z",
+  "n_chars": 1577
+ },
+ {
+  "title": "Apprenticeship learning",
+  "pageid": 19463198,
+  "revid": 1388581485,
+  "timestamp": "2026-11-28T22:23:15Z",
+  "n_chars": 6119
+ },
+ {
+  "title": "Artificial intelligence in hiring",
+  "pageid": 66026469,
+  "revid": 1388813461,
+  "timestamp": "2026-11-30T06:13:17Z",
+  "n_chars": 12624
+ },
+ {
+  "title": "Audio inpainting",
+  "pageid": 74274244,
+  "revid": 1350972298,
+  "timestamp": "2026-04-25T04:11:57Z",
+  "n_chars": 9989
+ },
+ {
+  "title": "Automated decision-making",
+  "pageid": 68710620,
+  "revid": 1386724489,
+  "timestamp": "2026-11-20T05:13:48Z",
+  "n_chars": 19782
+ },
+ {
+  "title": "Automated machine learning",
+  "pageid": 55843837,
+  "revid": 1381632716,
+  "timestamp": "2026-10-23T19:59:53Z",
+  "n_chars": 5221
+ },
+ {
+  "title": "Automation in construction",
+  "pageid": 65834550,
+  "revid": 1382097314,
+  "timestamp": "2026-10-26T16:06:57Z",
+  "n_chars": 4273
+ },
+ {
+  "title": "Bag-of-words model",
+  "pageid": 14003441,
+  "revid": 1376504151,
+  "timestamp": "2026-09-24T15:17:06Z",
+  "n_chars": 3659
+ },
+ {
+  "title": "Ball tree",
+  "pageid": 31877832,
+  "revid": 1369580746,
+  "timestamp": "2026-08-15T21:32:15Z",
+  "n_chars": 7315
+ },
+ {
+  "title": "Base rate",
+  "pageid": 9732182,
+  "revid": 1372411011,
+  "timestamp": "2026-08-31T16:42:18Z",
+  "n_chars": 3506
+ },
+ {
+  "title": "Bayesian interpretation of kernel regularization",
+  "pageid": 35867897,
+  "revid": 1334689469,
+  "timestamp": "2026-01-25T02:20:10Z",
+  "n_chars": 9529
+ },
+ {
+  "title": "Bayesian optimization",
+  "pageid": 40973765,
+  "revid": 1377208101,
+  "timestamp": "2026-09-28T08:47:20Z",
+  "n_chars": 12328
+ },
+ {
+  "title": "Bayesian structural time series",
+  "pageid": 50211107,
+  "revid": 1307979873,
+  "timestamp": "2025-08-26T20:15:37Z",
+  "n_chars": 2910
+ },
+ {
+  "title": "Yoshua Bengio",
+  "pageid": 47749536,
+  "revid": 1387687765,
+  "timestamp": "2026-11-25T03:15:06Z",
+  "n_chars": 10652
+ },
+ {
+  "title": "Binary classification",
+  "pageid": 205393,
+  "revid": 1359081609,
+  "timestamp": "2026-06-12T23:44:49Z",
+  "n_chars": 8938
+ },
+ {
+  "title": "Bioserenity",
+  "pageid": 68692311,
+  "revid": 1387138877,
+  "timestamp": "2026-11-22T19:12:40Z",
+  "n_chars": 2991
+ },
+ {
+  "title": "Bradley\u2013Terry model",
+  "pageid": 44439173,
+  "revid": 1388201014,
+  "timestamp": "2026-11-27T01:16:07Z",
+  "n_chars": 9818
+ },
+ {
+  "title": "Category utility",
+  "pageid": 8964665,
+  "revid": 1379281867,
+  "timestamp": "2026-10-09T01:19:29Z",
+  "n_chars": 14780
+ },
+ {
+  "title": "CIML community portal",
+  "pageid": 22795783,
+  "revid": 1362130264,
+  "timestamp": "2026-07-02T03:00:00Z",
+  "n_chars": 2561
+ },
+ {
+  "title": "Circuit (neural network)",
+  "pageid": 82760731,
+  "revid": 1349745595,
+  "timestamp": "2026-04-18T19:08:39Z",
+  "n_chars": 5953
+ },
+ {
+  "title": "Co-training",
+  "pageid": 18586131,
+  "revid": 1385143032,
+  "timestamp": "2026-11-12T02:43:00Z",
+  "n_chars": 4066
+ },
+ {
+  "title": "Cognitive robotics",
+  "pageid": 2934910,
+  "revid": 1376354481,
+  "timestamp": "2026-09-23T17:10:01Z",
+  "n_chars": 5694
+ },
+ {
+  "title": "Compute (machine learning)",
+  "pageid": 83285388,
+  "revid": 1387523318,
+  "timestamp": "2026-11-24T10:01:22Z",
+  "n_chars": 6161
+ },
+ {
+  "title": "Concept drift",
+  "pageid": 3118600,
+  "revid": 1388852703,
+  "timestamp": "2026-11-30T13:43:17Z",
+  "n_chars": 23623
+ },
+ {
+  "title": "Conditional random field",
+  "pageid": 4118276,
+  "revid": 1388228052,
+  "timestamp": "2026-11-27T04:24:41Z",
+  "n_chars": 8999
+ },
+ {
+  "title": "Contrastive language\u2013image pre-training",
+  "pageid": 67219182,
+  "revid": 1388594913,
+  "timestamp": "2026-11-28T23:38:00Z",
+  "n_chars": 10516
+ },
+ {
+  "title": "Cost-sensitive machine learning",
+  "pageid": 75768013,
+  "revid": 1386831204,
+  "timestamp": "2026-11-20T21:46:56Z",
+  "n_chars": 3100
+ },
+ {
+  "title": "Coupled pattern learner",
+  "pageid": 34042707,
+  "revid": 1316624081,
+  "timestamp": "2025-10-13T15:50:54Z",
+  "n_chars": 7296
+ },
+ {
+  "title": "Croissant (metadata format)",
+  "pageid": 81339528,
+  "revid": 1357609653,
+  "timestamp": "2026-06-03T16:41:18Z",
+  "n_chars": 2205
+ },
+ {
+  "title": "Cross-entropy method",
+  "pageid": 5767980,
+  "revid": 1324912759,
+  "timestamp": "2025-11-30T05:25:20Z",
+  "n_chars": 4797
+ },
+ {
+  "title": "Data augmentation",
+  "pageid": 51443362,
+  "revid": 1368922770,
+  "timestamp": "2026-08-11T21:50:44Z",
+  "n_chars": 7733
+ },
+ {
+  "title": "Data exploration",
+  "pageid": 43385931,
+  "revid": 1379881783,
+  "timestamp": "2026-10-12T12:25:48Z",
+  "n_chars": 3425
+ },
+ {
+  "title": "Data preprocessing",
+  "pageid": 12386904,
+  "revid": 1335674290,
+  "timestamp": "2026-01-30T15:12:42Z",
+  "n_chars": 8555
+ },
+ {
+  "title": "Astroinformatics",
+  "pageid": 28326718,
+  "revid": 1387432278,
+  "timestamp": "2026-11-23T22:41:32Z",
+  "n_chars": 10331
+ },
+ {
+  "title": "Data-driven model",
+  "pageid": 73682940,
+  "revid": 1349176242,
+  "timestamp": "2026-04-16T03:45:23Z",
+  "n_chars": 3359
+ },
+ {
+  "title": "Dataset shift",
+  "pageid": 83055336,
+  "revid": 1384637937,
+  "timestamp": "2026-11-09T07:36:52Z",
+  "n_chars": 1452
+ },
+ {
+  "title": "AI alignment",
+  "pageid": 50785023,
+  "revid": 1389092085,
+  "timestamp": "2026-12-01T19:45:23Z",
+  "n_chars": 45027
+ },
+ {
+  "title": "Decision tree pruning",
+  "pageid": 5462075,
+  "revid": 1388401373,
+  "timestamp": "2026-11-28T01:23:51Z",
+  "n_chars": 6614
+ },
+ {
+  "title": "Deep tomographic reconstruction",
+  "pageid": 79227492,
+  "revid": 1372905867,
+  "timestamp": "2026-09-02T22:25:31Z",
+  "n_chars": 3147
+ },
+ {
+  "title": "Developmental robotics",
+  "pageid": 1422176,
+  "revid": 1388245107,
+  "timestamp": "2026-11-27T06:50:19Z",
+  "n_chars": 17067
+ },
+ {
+  "title": "Differentially private stochastic gradient descent",
+  "pageid": 83503300,
+  "revid": 1378662774,
+  "timestamp": "2026-10-05T14:57:55Z",
+  "n_chars": 10198
+ },
+ {
+  "title": "Discovery system (artificial intelligence)",
+  "pageid": 66775160,
+  "revid": 1385822366,
+  "timestamp": "2026-11-15T10:33:38Z",
+  "n_chars": 3245
+ },
+ {
+  "title": "Distillation attack",
+  "pageid": 84648730,
+  "revid": 1388154248,
+  "timestamp": "2026-11-26T20:51:00Z",
+  "n_chars": 38743
+ },
+ {
+  "title": "Document classification",
+  "pageid": 1331441,
+  "revid": 1375604814,
+  "timestamp": "2026-09-18T20:50:06Z",
+  "n_chars": 6629
+ },
+ {
+  "title": "Domain adaptation",
+  "pageid": 45390860,
+  "revid": 1367087267,
+  "timestamp": "2026-07-31T22:36:56Z",
+  "n_chars": 6896
+ },
+ {
+  "title": "Double descent",
+  "pageid": 3257325,
+  "revid": 1371816298,
+  "timestamp": "2026-08-28T16:55:08Z",
+  "n_chars": 3689
+ },
+ {
+  "title": "EfficientNet",
+  "pageid": 78149844,
+  "revid": 1388602353,
+  "timestamp": "2026-11-29T00:17:58Z",
+  "n_chars": 2547
+ },
+ {
+  "title": "ELMo",
+  "pageid": 64781650,
+  "revid": 1354732604,
+  "timestamp": "2026-05-18T00:39:07Z",
+  "n_chars": 5092
+ },
+ {
+  "title": "EM algorithm and GMM model",
+  "pageid": 64563432,
+  "revid": 1329456669,
+  "timestamp": "2025-12-26T05:19:43Z",
+  "n_chars": 3439
+ },
+ {
+  "title": "Embedding (machine learning)",
+  "pageid": 79351893,
+  "revid": 1375060623,
+  "timestamp": "2026-09-15T16:39:32Z",
+  "n_chars": 2035
+ },
+ {
+  "title": "Empirical dynamic modeling",
+  "pageid": 69664162,
+  "revid": 1384688815,
+  "timestamp": "2026-11-09T16:12:45Z",
+  "n_chars": 8325
+ },
+ {
+  "title": "Empirical risk minimization",
+  "pageid": 1455062,
+  "revid": 1315640497,
+  "timestamp": "2025-10-07T20:26:16Z",
+  "n_chars": 6970
+ },
+ {
+  "title": "Energy-based model",
+  "pageid": 63087895,
+  "revid": 1381451170,
+  "timestamp": "2026-10-22T16:13:24Z",
+  "n_chars": 8318
+ },
+ {
+  "title": "Evaluation of binary classifiers",
+  "pageid": 43218024,
+  "revid": 1339785632,
+  "timestamp": "2026-02-22T09:01:43Z",
+  "n_chars": 17584
+ },
+ {
+  "title": "Evolvability (computer science)",
+  "pageid": 8416103,
+  "revid": 1364900833,
+  "timestamp": "2026-07-19T04:25:25Z",
+  "n_chars": 4490
+ },
+ {
+  "title": "Explanation-based learning",
+  "pageid": 21638340,
+  "revid": 1380633675,
+  "timestamp": "2026-10-16T23:49:35Z",
+  "n_chars": 3999
+ },
+ {
+  "title": "Exploration\u2013exploitation dilemma",
+  "pageid": 73127816,
+  "revid": 1362095688,
+  "timestamp": "2026-07-01T22:13:31Z",
+  "n_chars": 7486
+ },
+ {
+  "title": "Fairness (machine learning)",
+  "pageid": 62683332,
+  "revid": 1388284543,
+  "timestamp": "2026-11-27T12:02:52Z",
+  "n_chars": 38703
+ },
+ {
+  "title": "Feature (machine learning)",
+  "pageid": 1299404,
+  "revid": 1378655637,
+  "timestamp": "2026-10-05T13:56:32Z",
+  "n_chars": 6317
+ },
+ {
+  "title": "Feature hashing",
+  "pageid": 36126852,
+  "revid": 1314772715,
+  "timestamp": "2025-10-03T04:26:39Z",
+  "n_chars": 10907
+ },
+ {
+  "title": "Feature Importance",
+  "pageid": 81984015,
+  "revid": 1384007378,
+  "timestamp": "2026-11-06T02:57:17Z",
+  "n_chars": 7005
+ },
+ {
+  "title": "Feature scaling",
+  "pageid": 34061548,
+  "revid": 1304314661,
+  "timestamp": "2025-08-05T08:16:29Z",
+  "n_chars": 4747
+ },
+ {
+  "title": "Few-shot learning",
+  "pageid": 73291892,
+  "revid": 1388336536,
+  "timestamp": "2026-11-27T18:08:36Z",
+  "n_chars": 1403
+ },
+ {
+  "title": "Fine-tuning (deep learning)",
+  "pageid": 73250406,
+  "revid": 1384627410,
+  "timestamp": "2026-11-09T05:49:58Z",
+  "n_chars": 5281
+ },
+ {
+  "title": "Fitness approximation",
+  "pageid": 22142854,
+  "revid": 1381570041,
+  "timestamp": "2026-10-23T11:30:27Z",
+  "n_chars": 2512
+ },
+ {
+  "title": "Flow-based generative model",
+  "pageid": 67064736,
+  "revid": 1369586372,
+  "timestamp": "2026-08-15T22:18:43Z",
+  "n_chars": 28049
+ },
+ {
+  "title": "Flux (machine-learning framework)",
+  "pageid": 60929882,
+  "revid": 1388590720,
+  "timestamp": "2026-11-28T23:12:44Z",
+  "n_chars": 1958
+ },
+ {
+  "title": "Force control",
+  "pageid": 74609356,
+  "revid": 1341890287,
+  "timestamp": "2026-03-05T19:36:56Z",
+  "n_chars": 22004
+ },
+ {
+  "title": "Formal concept analysis",
+  "pageid": 313845,
+  "revid": 1373169148,
+  "timestamp": "2026-09-04T11:13:51Z",
+  "n_chars": 21337
+ },
+ {
+  "title": "Generalized additive model for location, scale and shape",
+  "pageid": 27406611,
+  "revid": 1381179110,
+  "timestamp": "2026-10-20T14:00:09Z",
+  "n_chars": 9337
+ },
+ {
+  "title": "Generative AI",
+  "pageid": 73291755,
+  "revid": 1388830828,
+  "timestamp": "2026-11-30T09:22:12Z",
+  "n_chars": 44219
+ },
+ {
+  "title": "Generative model",
+  "pageid": 1222578,
+  "revid": 1384519170,
+  "timestamp": "2026-11-08T17:15:23Z",
+  "n_chars": 11894
+ },
+ {
+  "title": "Geometric feature learning",
+  "pageid": 34633465,
+  "revid": 1301937310,
+  "timestamp": "2025-07-22T13:37:13Z",
+  "n_chars": 22955
+ },
+ {
+  "title": "GGUF",
+  "pageid": 76923538,
+  "revid": 1387841843,
+  "timestamp": "2026-11-25T18:28:57Z",
+  "n_chars": 6557
+ },
+ {
+  "title": "GLM (AI)",
+  "pageid": 83531761,
+  "revid": 1388606571,
+  "timestamp": "2026-11-29T00:40:48Z",
+  "n_chars": 3868
+ },
+ {
+  "title": "Google Colab",
+  "pageid": 67899364,
+  "revid": 1388595276,
+  "timestamp": "2026-11-28T23:40:16Z",
+  "n_chars": 1703
+ },
+ {
+  "title": "Granular computing",
+  "pageid": 1041204,
+  "revid": 1374004345,
+  "timestamp": "2026-09-09T06:14:23Z",
+  "n_chars": 21973
+ },
+ {
+  "title": "Grokking (machine learning)",
+  "pageid": 77080272,
+  "revid": 1378643739,
+  "timestamp": "2026-10-05T12:02:25Z",
+  "n_chars": 3292
+ },
+ {
+  "title": "H (company)",
+  "pageid": 79230505,
+  "revid": 1378870156,
+  "timestamp": "2026-10-06T16:53:26Z",
+  "n_chars": 4225
+ },
+ {
+  "title": "H2O (software)",
+  "pageid": 77099375,
+  "revid": 1388601253,
+  "timestamp": "2026-11-29T00:12:48Z",
+  "n_chars": 3755
+ },
+ {
+  "title": "Halite AI Programming Competition",
+  "pageid": 58651338,
+  "revid": 1380683353,
+  "timestamp": "2026-10-17T06:41:41Z",
+  "n_chars": 2497
+ },
+ {
+  "title": "Hallucination (artificial intelligence)",
+  "pageid": 72607666,
+  "revid": 1387164995,
+  "timestamp": "2026-11-22T21:32:16Z",
+  "n_chars": 35544
+ },
+ {
+  "title": "Hierarchical navigable small world",
+  "pageid": 76162223,
+  "revid": 1389042993,
+  "timestamp": "2026-12-01T13:19:29Z",
+  "n_chars": 5367
+ },
+ {
+  "title": "Hierarchical Risk Parity",
+  "pageid": 78681967,
+  "revid": 1371041323,
+  "timestamp": "2026-08-24T06:37:21Z",
+  "n_chars": 17099
+ },
+ {
+  "title": "Highway network",
+  "pageid": 55375136,
+  "revid": 1388375198,
+  "timestamp": "2026-11-27T22:38:41Z",
+  "n_chars": 4431
+ },
+ {
+  "title": "Hugging Face",
+  "pageid": 71431971,
+  "revid": 1387278671,
+  "timestamp": "2026-11-23T07:24:57Z",
+  "n_chars": 6787
+ },
+ {
+  "title": "Human-in-the-loop",
+  "pageid": 22904524,
+  "revid": 1365133589,
+  "timestamp": "2026-07-20T13:08:15Z",
+  "n_chars": 4852
+ },
+ {
+  "title": "Hyperparameter (machine learning)",
+  "pageid": 32402755,
+  "revid": 1387254188,
+  "timestamp": "2026-11-23T04:42:50Z",
+  "n_chars": 5968
+ },
+ {
+  "title": "Prompt engineering",
+  "pageid": 69071767,
+  "revid": 1388811842,
+  "timestamp": "2026-11-30T05:57:49Z",
+  "n_chars": 19948
+ },
+ {
+  "title": "Inauthentic text",
+  "pageid": 5008963,
+  "revid": 1363743353,
+  "timestamp": "2026-07-12T03:41:21Z",
+  "n_chars": 2125
+ },
+ {
+  "title": "Inception score",
+  "pageid": 71300141,
+  "revid": 1328887344,
+  "timestamp": "2025-12-22T10:28:22Z",
+  "n_chars": 3346
+ },
+ {
+  "title": "Inductive bias",
+  "pageid": 173926,
+  "revid": 1378631906,
+  "timestamp": "2026-10-05T09:57:56Z",
+  "n_chars": 3982
+ },
+ {
+  "title": "Inductive probability",
+  "pageid": 42579971,
+  "revid": 1370039711,
+  "timestamp": "2026-08-18T19:58:57Z",
+  "n_chars": 33564
+ },
+ {
+  "title": "Inductive programming",
+  "pageid": 41644056,
+  "revid": 1388398225,
+  "timestamp": "2026-11-28T01:02:18Z",
+  "n_chars": 7675
+ },
+ {
+  "title": "Inferential theory of learning",
+  "pageid": 33762888,
+  "revid": 1371233281,
+  "timestamp": "2026-08-25T09:39:43Z",
+  "n_chars": 1306
+ },
+ {
+  "title": "Instance selection",
+  "pageid": 53279262,
+  "revid": 1368033846,
+  "timestamp": "2026-08-06T16:55:52Z",
+  "n_chars": 3556
+ },
+ {
+  "title": "Instance-based learning",
+  "pageid": 22589574,
+  "revid": 1368636219,
+  "timestamp": "2026-08-10T05:54:50Z",
+  "n_chars": 1929
+ },
+ {
+  "title": "Intelligent automation",
+  "pageid": 69232536,
+  "revid": 1388836766,
+  "timestamp": "2026-11-30T10:32:42Z",
+  "n_chars": 5639
+ },
+ {
+  "title": "Journal of Machine Learning Research",
+  "pageid": 5721283,
+  "revid": 1374324472,
+  "timestamp": "2026-09-11T08:43:55Z",
+  "n_chars": 1793
+ },
+ {
+  "title": "Kernel density estimation",
+  "pageid": 2090057,
+  "revid": 1388419962,
+  "timestamp": "2026-11-28T03:34:26Z",
+  "n_chars": 23169
+ },
+ {
+  "title": "Kernel embedding of distributions",
+  "pageid": 41370976,
+  "revid": 1380339908,
+  "timestamp": "2026-10-15T03:43:18Z",
+  "n_chars": 31705
+ },
+ {
+  "title": "Knowledge graph embedding",
+  "pageid": 67944487,
+  "revid": 1376502793,
+  "timestamp": "2026-09-24T15:05:20Z",
+  "n_chars": 24856
+ },
+ {
+  "title": "Knowledge integration",
+  "pageid": 4144848,
+  "revid": 1361257108,
+  "timestamp": "2026-06-26T19:02:35Z",
+  "n_chars": 3875
+ },
+ {
+  "title": "Kolmogorov\u2013Arnold Networks",
+  "pageid": 81016886,
+  "revid": 1377952238,
+  "timestamp": "2026-10-02T02:54:00Z",
+  "n_chars": 7106
+ },
+ {
+  "title": "Labeled data",
+  "pageid": 54033657,
+  "revid": 1360700946,
+  "timestamp": "2026-06-23T02:10:26Z",
+  "n_chars": 3360
+ },
+ {
+  "title": "Lazy learning",
+  "pageid": 10747879,
+  "revid": 1331936512,
+  "timestamp": "2026-01-09T00:47:11Z",
+  "n_chars": 6048
+ },
+ {
+  "title": "Leakage (machine learning)",
+  "pageid": 62817500,
+  "revid": 1382562268,
+  "timestamp": "2026-10-29T07:21:32Z",
+  "n_chars": 4577
+ },
+ {
+  "title": "Learnable function class",
+  "pageid": 48827727,
+  "revid": 1324152423,
+  "timestamp": "2025-11-25T21:37:24Z",
+  "n_chars": 5602
+ },
+ {
+  "title": "Learning automaton",
+  "pageid": 3274742,
+  "revid": 1388430557,
+  "timestamp": "2026-11-28T04:40:46Z",
+  "n_chars": 4374
+ },
+ {
+  "title": "Learning curve (machine learning)",
+  "pageid": 59968610,
+  "revid": 1360222704,
+  "timestamp": "2026-06-20T01:11:11Z",
+  "n_chars": 2567
+ },
+ {
+  "title": "Learning to rank",
+  "pageid": 25050663,
+  "revid": 1384656849,
+  "timestamp": "2026-11-09T11:00:15Z",
+  "n_chars": 12932
+ },
+ {
+  "title": "Linear predictor function",
+  "pageid": 35272263,
+  "revid": 1374524595,
+  "timestamp": "2026-09-12T16:18:54Z",
+  "n_chars": 8953
+ },
+ {
+  "title": "Linear separability",
+  "pageid": 523173,
+  "revid": 1376060476,
+  "timestamp": "2026-09-21T20:16:19Z",
+  "n_chars": 6165
+ },
+ {
+  "title": "LlamaIndex",
+  "pageid": 81834114,
+  "revid": 1384448385,
+  "timestamp": "2026-11-08T07:30:19Z",
+  "n_chars": 5136
+ },
+ {
+  "title": "LLM-as-a-Judge",
+  "pageid": 79975879,
+  "revid": 1388812240,
+  "timestamp": "2026-11-30T06:01:43Z",
+  "n_chars": 11863
+ },
+ {
+  "title": "Local case-control sampling",
+  "pageid": 46963137,
+  "revid": 1324932337,
+  "timestamp": "2025-11-30T08:41:28Z",
+  "n_chars": 4293
+ },
+ {
+  "title": "LoRA (machine learning)",
+  "pageid": 82193359,
+  "revid": 1383909197,
+  "timestamp": "2026-11-05T14:39:55Z",
+  "n_chars": 4676
+ },
+ {
+  "title": "Lottery ticket hypothesis",
+  "pageid": 77166040,
+  "revid": 1384550666,
+  "timestamp": "2026-11-08T20:43:58Z",
+  "n_chars": 2664
+ },
+ {
+  "title": "Lyra (codec)",
+  "pageid": 71354664,
+  "revid": 1369674325,
+  "timestamp": "2026-08-16T12:15:02Z",
+  "n_chars": 3544
+ },
+ {
+  "title": "M-theory (learning framework)",
+  "pageid": 44632031,
+  "revid": 1387414533,
+  "timestamp": "2026-11-23T21:18:32Z",
+  "n_chars": 20276
+ },
+ {
+  "title": "Machine Learning (journal)",
+  "pageid": 5721403,
+  "revid": 1384708642,
+  "timestamp": "2026-11-09T18:44:13Z",
+  "n_chars": 3311
+ },
+ {
+  "title": "Machine learning control",
+  "pageid": 53802271,
+  "revid": 1382727985,
+  "timestamp": "2026-10-29T23:57:07Z",
+  "n_chars": 3803
+ },
+ {
+  "title": "Machine learning in biology",
+  "pageid": 53970843,
+  "revid": 1387730738,
+  "timestamp": "2026-11-25T06:39:56Z",
+  "n_chars": 37959
+ },
+ {
+  "title": "Machine learning in earth sciences",
+  "pageid": 68735447,
+  "revid": 1388458062,
+  "timestamp": "2026-11-28T07:39:02Z",
+  "n_chars": 17264
+ },
+ {
+  "title": "Machine learning in physics",
+  "pageid": 61373032,
+  "revid": 1386021429,
+  "timestamp": "2026-11-16T12:22:36Z",
+  "n_chars": 5045
+ },
+ {
+  "title": "Machine learning in video games",
+  "pageid": 60951296,
+  "revid": 1369246641,
+  "timestamp": "2026-08-13T20:00:03Z",
+  "n_chars": 19932
+ },
+ {
+  "title": "Machine unlearning",
+  "pageid": 78565600,
+  "revid": 1388386843,
+  "timestamp": "2026-11-27T23:56:58Z",
+  "n_chars": 12275
+ },
+ {
+  "title": "Machine-learned interatomic potential",
+  "pageid": 74269270,
+  "revid": 1387314712,
+  "timestamp": "2026-11-23T10:51:37Z",
+  "n_chars": 8645
+ },
+ {
+  "title": "Manifold hypothesis",
+  "pageid": 68581881,
+  "revid": 1388240786,
+  "timestamp": "2026-11-27T06:10:39Z",
+  "n_chars": 2934
+ },
+ {
+  "title": "Manifold regularization",
+  "pageid": 48777199,
+  "revid": 1388464523,
+  "timestamp": "2026-11-28T08:12:39Z",
+  "n_chars": 11623
+ },
+ {
+  "title": "The Master Algorithm",
+  "pageid": 47937215,
+  "revid": 1388644338,
+  "timestamp": "2026-11-29T04:39:55Z",
+  "n_chars": 2156
+ },
+ {
+  "title": "Matchbox Educable Noughts and Crosses Engine",
+  "pageid": 63983302,
+  "revid": 1388470279,
+  "timestamp": "2026-11-28T08:50:46Z",
+  "n_chars": 10820
+ },
+ {
+  "title": "Matrix regularization",
+  "pageid": 44628821,
+  "revid": 1384659964,
+  "timestamp": "2026-11-09T11:36:58Z",
+  "n_chars": 9518
+ },
+ {
+  "title": "MAUVE (metric)",
+  "pageid": 82018546,
+  "revid": 1386017241,
+  "timestamp": "2026-11-16T11:47:40Z",
+  "n_chars": 3213
+ },
+ {
+  "title": "Mechanistic interpretability",
+  "pageid": 79868032,
+  "revid": 1385309706,
+  "timestamp": "2026-11-12T18:49:17Z",
+  "n_chars": 3029
+ },
+ {
+  "title": "Membership inference attack",
+  "pageid": 84002567,
+  "revid": 1372769303,
+  "timestamp": "2026-09-02T04:55:12Z",
+  "n_chars": 9456
+ },
+ {
+  "title": "Meta-learning (computer science)",
+  "pageid": 4615464,
+  "revid": 1365457010,
+  "timestamp": "2026-07-22T14:56:48Z",
+  "n_chars": 12431
+ },
+ {
+  "title": "MLOps",
+  "pageid": 59067677,
+  "revid": 1383790318,
+  "timestamp": "2026-11-04T21:58:52Z",
+  "n_chars": 5960
+ },
+ {
+  "title": "MobileNet",
+  "pageid": 78148688,
+  "revid": 1350591938,
+  "timestamp": "2026-04-22T20:38:22Z",
+  "n_chars": 4076
+ },
+ {
+  "title": "Mode collapse",
+  "pageid": 78998190,
+  "revid": 1380961904,
+  "timestamp": "2026-10-19T02:26:18Z",
+  "n_chars": 5304
+ },
+ {
+  "title": "Model compression",
+  "pageid": 78148111,
+  "revid": 1352523580,
+  "timestamp": "2026-05-04T18:09:09Z",
+  "n_chars": 4961
+ },
+ {
+  "title": "Mountain car problem",
+  "pageid": 33998310,
+  "revid": 1362725826,
+  "timestamp": "2026-07-05T20:54:59Z",
+  "n_chars": 5545
+ },
+ {
+  "title": "Multi-armed bandit",
+  "pageid": 2854828,
+  "revid": 1388864080,
+  "timestamp": "2026-11-30T15:33:49Z",
+  "n_chars": 30355
+ },
+ {
+  "title": "Multi-task learning",
+  "pageid": 938663,
+  "revid": 1381517498,
+  "timestamp": "2026-10-23T01:40:31Z",
+  "n_chars": 19300
+ },
+ {
+  "title": "Multimodal representation learning",
+  "pageid": 79726065,
+  "revid": 1384605100,
+  "timestamp": "2026-11-09T02:35:17Z",
+  "n_chars": 8309
+ },
+ {
+  "title": "Multimodal sentiment analysis",
+  "pageid": 57687371,
+  "revid": 1371654582,
+  "timestamp": "2026-08-27T17:38:08Z",
+  "n_chars": 5912
+ },
+ {
+  "title": "Multiple instance learning",
+  "pageid": 48841414,
+  "revid": 1388492636,
+  "timestamp": "2026-11-28T11:47:21Z",
+  "n_chars": 25537
+ },
+ {
+  "title": "Multiplicative weight update method",
+  "pageid": 52242050,
+  "revid": 1371886486,
+  "timestamp": "2026-08-29T03:01:52Z",
+  "n_chars": 15743
+ },
+ {
+  "title": "Multivariate adaptive regression spline",
+  "pageid": 18475546,
+  "revid": 1375126625,
+  "timestamp": "2026-09-16T00:39:10Z",
+  "n_chars": 13542
+ },
+ {
+  "title": "Native-language identification",
+  "pageid": 45627703,
+  "revid": 1346046449,
+  "timestamp": "2026-03-29T16:59:34Z",
+  "n_chars": 3130
+ },
+ {
+  "title": "Neural modeling fields",
+  "pageid": 19208664,
+  "revid": 1375051589,
+  "timestamp": "2026-09-15T15:31:42Z",
+  "n_chars": 17235
+ },
+ {
+  "title": "Neural network quantum states",
+  "pageid": 66307448,
+  "revid": 1329657165,
+  "timestamp": "2025-12-27T07:33:57Z",
+  "n_chars": 3008
+ },
+ {
+  "title": "Normalization (machine learning)",
+  "pageid": 77557393,
+  "revid": 1388557447,
+  "timestamp": "2026-11-28T19:51:11Z",
+  "n_chars": 16412
+ },
+ {
+  "title": "Open weights",
+  "pageid": 83812441,
+  "revid": 1382002819,
+  "timestamp": "2026-10-26T00:28:42Z",
+  "n_chars": 5916
+ },
+ {
+  "title": "Paraphrasing (computational linguistics)",
+  "pageid": 56142183,
+  "revid": 1388846779,
+  "timestamp": "2026-11-30T12:36:06Z",
+  "n_chars": 11561
+ },
+ {
+  "title": "Parity learning",
+  "pageid": 23864280,
+  "revid": 1380871712,
+  "timestamp": "2026-10-18T13:23:38Z",
+  "n_chars": 1581
+ },
+ {
+  "title": "Pattern language (formal languages)",
+  "pageid": 40946774,
+  "revid": 1387784824,
+  "timestamp": "2026-11-25T12:24:12Z",
+  "n_chars": 5946
+ },
+ {
+  "title": "Pattern recognition",
+  "pageid": 126706,
+  "revid": 1388522771,
+  "timestamp": "2026-11-28T15:55:39Z",
+  "n_chars": 22978
+ },
+ {
+  "title": "Perceiver",
+  "pageid": 68379149,
+  "revid": 1384388531,
+  "timestamp": "2026-11-08T00:53:25Z",
+  "n_chars": 3502
+ },
+ {
+  "title": "Perception error model",
+  "pageid": 82019003,
+  "revid": 1380987906,
+  "timestamp": "2026-10-19T07:43:47Z",
+  "n_chars": 5180
+ },
+ {
+  "title": "PHerc. Paris. 4",
+  "pageid": 76032166,
+  "revid": 1345271880,
+  "timestamp": "2026-03-25T07:48:15Z",
+  "n_chars": 5735
+ },
+ {
+  "title": "Phi coefficient",
+  "pageid": 23240139,
+  "revid": 1373684317,
+  "timestamp": "2026-09-07T08:45:01Z",
+  "n_chars": 9045
+ },
+ {
+  "title": "Physical Intelligence Inc.",
+  "pageid": 82520407,
+  "revid": 1384650858,
+  "timestamp": "2026-11-09T09:57:43Z",
+  "n_chars": 3938
+ },
+ {
+  "title": "Polysemanticity",
+  "pageid": 82765436,
+  "revid": 1385348491,
+  "timestamp": "2026-11-12T22:40:46Z",
+  "n_chars": 3656
+ },
+ {
+  "title": "Predictive learning",
+  "pageid": 2291650,
+  "revid": 1382033067,
+  "timestamp": "2026-10-26T03:56:17Z",
+  "n_chars": 6644
+ },
+ {
+  "title": "Predictive state representation",
+  "pageid": 11360852,
+  "revid": 1388539826,
+  "timestamp": "2026-11-28T18:00:32Z",
+  "n_chars": 2873
+ },
+ {
+  "title": "Preference learning",
+  "pageid": 34072838,
+  "revid": 1365855504,
+  "timestamp": "2026-07-24T20:59:02Z",
+  "n_chars": 4405
+ },
+ {
+  "title": "Prior knowledge for pattern recognition",
+  "pageid": 6881120,
+  "revid": 1329489787,
+  "timestamp": "2025-12-26T09:36:40Z",
+  "n_chars": 4027
+ },
+ {
+  "title": "Proaftn",
+  "pageid": 30992863,
+  "revid": 1049731826,
+  "timestamp": "2021-10-13T14:34:25Z",
+  "n_chars": 2043
+ },
+ {
+  "title": "Probabilistic numerics",
+  "pageid": 69088046,
+  "revid": 1369996234,
+  "timestamp": "2026-08-18T13:52:12Z",
+  "n_chars": 15991
+ },
+ {
+  "title": "Probability matching",
+  "pageid": 9731945,
+  "revid": 1386404102,
+  "timestamp": "2026-11-18T09:41:56Z",
+  "n_chars": 1520
+ },
+ {
+  "title": "Product of experts",
+  "pageid": 24825162,
+  "revid": 1297371670,
+  "timestamp": "2025-06-25T19:55:57Z",
+  "n_chars": 1550
+ },
+ {
+  "title": "Products and applications of OpenAI",
+  "pageid": 80209622,
+  "revid": 1388524035,
+  "timestamp": "2026-11-28T16:05:28Z",
+  "n_chars": 24361
+ },
+ {
+  "title": "Programming by example",
+  "pageid": 8880387,
+  "revid": 1330545335,
+  "timestamp": "2026-01-01T01:54:58Z",
+  "n_chars": 2205
+ },
+ {
+  "title": "Proximal gradient methods for learning",
+  "pageid": 41200806,
+  "revid": 1388548852,
+  "timestamp": "2026-11-28T18:50:46Z",
+  "n_chars": 9647
+ },
+ {
+  "title": "Quantification (machine learning)",
+  "pageid": 69310432,
+  "revid": 1387294717,
+  "timestamp": "2026-11-23T08:56:42Z",
+  "n_chars": 7152
+ },
+ {
+  "title": "Quantum machine learning",
+  "pageid": 44108758,
+  "revid": 1388556636,
+  "timestamp": "2026-11-28T19:45:40Z",
+  "n_chars": 35202
+ },
+ {
+  "title": "Rabbit r1",
+  "pageid": 75855185,
+  "revid": 1386307535,
+  "timestamp": "2026-11-17T21:21:43Z",
+  "n_chars": 8187
+ },
+ {
+  "title": "Rademacher complexity",
+  "pageid": 14529261,
+  "revid": 1388263335,
+  "timestamp": "2026-11-27T09:33:01Z",
+  "n_chars": 10598
+ },
+ {
+  "title": "Random feature",
+  "pageid": 77992820,
+  "revid": 1384392170,
+  "timestamp": "2026-11-08T01:15:07Z",
+  "n_chars": 5202
+ },
+ {
+  "title": "Reasoning model",
+  "pageid": 79013463,
+  "revid": 1385331435,
+  "timestamp": "2026-11-12T20:55:54Z",
+  "n_chars": 12657
+ },
+ {
+  "title": "Reciprocal human machine learning",
+  "pageid": 74598694,
+  "revid": 1383367101,
+  "timestamp": "2026-11-02T09:03:24Z",
+  "n_chars": 2294
+ },
+ {
+  "title": "Recursive self-improvement",
+  "pageid": 1167455,
+  "revid": 1387306319,
+  "timestamp": "2026-11-23T10:01:08Z",
+  "n_chars": 2007
+ },
+ {
+  "title": "Relational data mining",
+  "pageid": 926722,
+  "revid": 1354541687,
+  "timestamp": "2026-05-17T01:38:34Z",
+  "n_chars": 1954
+ },
+ {
+  "title": "Reparameterization trick",
+  "pageid": 77939986,
+  "revid": 1368309804,
+  "timestamp": "2026-08-08T08:46:40Z",
+  "n_chars": 5415
+ },
+ {
+  "title": "Representation learning",
+  "pageid": 38870173,
+  "revid": 1387011412,
+  "timestamp": "2026-11-22T00:18:45Z",
+  "n_chars": 23209
+ },
+ {
+  "title": "Right to explanation",
+  "pageid": 54625345,
+  "revid": 1345561532,
+  "timestamp": "2026-03-26T19:39:01Z",
+  "n_chars": 12563
+ },
+ {
+  "title": "Robot learning",
+  "pageid": 3290880,
+  "revid": 1380703107,
+  "timestamp": "2026-10-17T09:53:00Z",
+  "n_chars": 5032
+ },
+ {
+  "title": "Robotic process automation",
+  "pageid": 47642826,
+  "revid": 1383697165,
+  "timestamp": "2026-11-04T06:07:58Z",
+  "n_chars": 14586
+ },
+ {
+  "title": "ROCm",
+  "pageid": 57013254,
+  "revid": 1388587381,
+  "timestamp": "2026-11-28T22:54:18Z",
+  "n_chars": 9578
+ },
+ {
+  "title": "Rule induction",
+  "pageid": 7517319,
+  "revid": 1302855569,
+  "timestamp": "2025-07-27T20:14:26Z",
+  "n_chars": 1589
+ },
+ {
+  "title": "Sample complexity",
+  "pageid": 43269516,
+  "revid": 1341166401,
+  "timestamp": "2026-03-01T20:52:01Z",
+  "n_chars": 7546
+ },
+ {
+  "title": "Semantic folding",
+  "pageid": 50222574,
+  "revid": 1388592953,
+  "timestamp": "2026-11-28T23:25:28Z",
+  "n_chars": 7407
+ },
+ {
+  "title": "Sequence labeling",
+  "pageid": 29288159,
+  "revid": 1297371070,
+  "timestamp": "2025-06-25T19:50:53Z",
+  "n_chars": 3096
+ },
+ {
+  "title": "Similarity learning",
+  "pageid": 38059657,
+  "revid": 1381027585,
+  "timestamp": "2026-10-19T15:08:12Z",
+  "n_chars": 5480
+ },
+ {
+  "title": "Socially assistive robot",
+  "pageid": 75038808,
+  "revid": 1388828099,
+  "timestamp": "2026-11-30T08:47:27Z",
+  "n_chars": 3744
+ },
+ {
+  "title": "Lynda Soderholm",
+  "pageid": 62162151,
+  "revid": 1374218586,
+  "timestamp": "2026-09-10T16:11:20Z",
+  "n_chars": 5908
+ },
+ {
+  "title": "Solomonoff's theory of inductive inference",
+  "pageid": 405562,
+  "revid": 1388617177,
+  "timestamp": "2026-11-29T01:45:48Z",
+  "n_chars": 10856
+ },
+ {
+  "title": "Spatial embedding",
+  "pageid": 66367931,
+  "revid": 1380994063,
+  "timestamp": "2026-10-19T09:10:14Z",
+  "n_chars": 5456
+ },
+ {
+  "title": "Spike-and-slab regression",
+  "pageid": 50227596,
+  "revid": 1385321950,
+  "timestamp": "2026-11-12T19:59:12Z",
+  "n_chars": 3263
+ },
+ {
+  "title": "Stability (learning theory)",
+  "pageid": 33886025,
+  "revid": 1362040236,
+  "timestamp": "2026-07-01T16:14:25Z",
+  "n_chars": 11206
+ },
+ {
+  "title": "Statistical learning theory",
+  "pageid": 1053303,
+  "revid": 1296238628,
+  "timestamp": "2025-06-18T19:24:20Z",
+  "n_chars": 7146
+ },
+ {
+  "title": "Statistical relational learning",
+  "pageid": 19667111,
+  "revid": 1292509882,
+  "timestamp": "2025-05-27T09:48:28Z",
+  "n_chars": 4307
+ },
+ {
+  "title": "Structural risk minimization",
+  "pageid": 10704974,
+  "revid": 1377133182,
+  "timestamp": "2026-09-28T01:19:42Z",
+  "n_chars": 2326
+ },
+ {
+  "title": "Structured sparsity regularization",
+  "pageid": 48844125,
+  "revid": 1369270391,
+  "timestamp": "2026-08-13T23:39:07Z",
+  "n_chars": 16336
+ },
+ {
+  "title": "Surrogate model",
+  "pageid": 6500531,
+  "revid": 1380715056,
+  "timestamp": "2026-10-17T11:48:50Z",
+  "n_chars": 10193
+ },
+ {
+  "title": "Sycophancy (artificial intelligence)",
+  "pageid": 83263042,
+  "revid": 1383351315,
+  "timestamp": "2026-11-02T06:54:47Z",
+  "n_chars": 15615
+ }
+]

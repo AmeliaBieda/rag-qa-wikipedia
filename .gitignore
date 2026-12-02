@@ -1,0 +1,44 @@
+# Data (raw text and embeddings stay out of Git)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/questions_validated.csv
+!data/processed/questions_split.csv
+
+# Model checkpoints, embeddings and FAISS indices
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+*.h5
+*.npy
+*.faiss
+*.parquet
+
+# Experiment tracking
+wandb/
+# mlruns/   # odkomentuj, jeśli folder stanie się zbyt duży
+
+# Python & environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# IDE & Jupyter
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+"""Executable CLI pipeline scripts for data preparation, retrieval benchmarking, and reader/XAI evaluation."""
